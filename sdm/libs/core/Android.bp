@@ -38,6 +38,7 @@ cc_library_shared {
         "": [],
         any @ value: [
             "//" + value + ":libpwirisfeature",
+            "//" + value + ":libpwirishal",
         ],
         default: [],
     }),

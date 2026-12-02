@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "44e5b846_9931f350",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001176
+      },
+      "writtenOn": "2026-12-02T21:22:07Z",
+      "side": 1,
+      "message": "Noticed jank, maybe causing ABI mismatch.",
+      "revId": "14d54beafabe7184079f5b651ed6930db4cab6ba",
+      "serverId": "3162e3d8-d894-470e-abd9-724f7b0effad"
+    }
+  ]
+}
